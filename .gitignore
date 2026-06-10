@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database/Logs (Should not be committed)
+logs/llm_logs.jsonl
+
+# Environment Configuration
+.env
+
+# System Files
+.DS_Store
+Thumbs.db
